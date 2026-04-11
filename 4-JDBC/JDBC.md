@@ -147,4 +147,40 @@ Initialy rs points to Before first row (BFR)
 
     ```close()```: Closes the ResultSet object and frees up memory and database resources. Always good practice to call this when you are done!
 
-    
+  ---  
+
+# Revisite 
+
+1) load the driver
+
+	method 1 -> ```class.forName("com.mysql.jdbc.Driver");```
+
+	method 2 -> ```DriverManager.registerDriver(new com.mysql.jdbc.Driver());```
+
+2) Create a connection
+```
+	connection con = DriverManager.getConnection("URL", "USERNAME", "PASSWORD");
+```
+3) Create query, Statement, PreparedStetement, CallableStatement
+
+eg. 
+```
+	String q = "SELECT * FROM students";
+	
+	Stetement stmt = con.createStatement();
+
+	ReasultSet set = stmt.executeQuery(q);
+```
+4) Process the data
+```
+	while(set.next()){
+		int id = set.getInt("studentID");// you can write column name or number of that coulumn in database
+		Stirng name = set.getString("studentName); // dont spell wrong 
+	}
+```
+
+5) close the connection 
+```
+	con.close();
+```
+<img src="jdbc.jpeg" width="800"/>
