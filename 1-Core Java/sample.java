@@ -10,6 +10,8 @@ public class sample {
     //     return 0;
     // }
     public static void main(String[] args) {
+
+        // boolean 
         char a = 'A';
         int b = (int)a;
         System.out.println(b); 
