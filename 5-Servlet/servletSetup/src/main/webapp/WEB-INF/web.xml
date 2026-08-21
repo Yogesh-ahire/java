@@ -1,8 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
-   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-   xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
-   version="6.0">
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+    
+     <servlet>
+        <servlet-name>cookies2</servlet-name>
+        <servlet-class>com.backend.core.CookieServlet2</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>cookies2</servlet-name>
+        <url-pattern>/cookieservlet2</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>cookies1</servlet-name>
+        <servlet-class>com.backend.core.CookieServlet1</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>cookies1</servlet-name>
+        <url-pattern>/cookieservlet1</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>result</servlet-name>
+        <servlet-class>com.backend.core.Product</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>result</servlet-name>
+        <url-pattern>/product</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>addition</servlet-name>
+        <servlet-class>com.backend.core.Add</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>addition</servlet-name>
+        <url-pattern>/opration</url-pattern>
+      </servlet-mapping>
+      
+    <servlet>
+        <servlet-name>register</servlet-name>
+        <servlet-class>com.backend.core.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>register</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>first</servlet-name>
+        <servlet-class>com.backend.core.FirstServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>first</servlet-name>
+        <url-pattern>/api/profile</url-pattern>
+    </servlet-mapping>
     <session-config>
         <session-timeout>
             30

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7615d775-2e87-4900-9dcf-ec805410a9eb" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/main/java/org/example/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/main/java/org/example/Config.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/main/java/org/example/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/main/java/org/example/Manager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/main/java/org/example/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/main/java/org/example/Teacher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/main/resources/ApplicationContext.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../IOCandDI/src/test/java/org/example/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/controller/AppController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/model/Product.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/repo/ProductRepo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/service/AppService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/ImageSave5.class" beforeDir="false" afterPath="$PROJECT_DIR$/../../4-JDBC/ImageSave5.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/ImageSave5.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../4-JDBC/ImageSave5.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/src/main/java/com/mycompany/largeimage6/GetData8.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/src/main/java/com/mycompany/largeimage6/GetData8.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/target/classes/com/mycompany/largeimage6/ConnectionProvider.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/target/classes/com/mycompany/largeimage6/DisplayImage9$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/target/classes/com/mycompany/largeimage6/DisplayImage9.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/target/classes/com/mycompany/largeimage6/GetData8.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/target/classes/com/mycompany/largeimage6/HelperClass9.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/target/classes/com/mycompany/largeimage6/LargeImage6.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../4-JDBC/LargeImage6/target/classes/com/mycompany/largeimage6/UpdateData7.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../5-Servlet/servletSetup/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../5-Servlet/servletSetup/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../5-Servlet/servletSetup/src/main/java/com/backend/core/firstServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../5-Servlet/servletSetup/src/main/java/com/backend/core/firstServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../5-Servlet/servletSetup/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../5-Servlet/servletSetup/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../5-Servlet/servletSetup/src/main/webapp/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../5-Servlet/servletSetup/src/main/webapp/index.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="3IA92yrjJXBbiKgZnjioCP7xCAk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.Main.executor": "Run",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "E:/programming Practice/java/7- Spring & Spring Boot/webProject/src/main/java/org/example/Main.java",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7615d775-2e87-4900-9dcf-ec805410a9eb" name="Changes" comment="" />
+      <created>1787196302910</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787196302910</updated>
+    </task>
+    <servers />
+  </component>
+</project>

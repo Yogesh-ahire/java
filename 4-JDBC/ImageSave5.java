@@ -16,7 +16,7 @@ public class ImageSave5 {
 
             PreparedStatement pstmt = con.prepareStatement(q);
 
-            FileInputStream fin = new FileInputStream("C:\\Users\\HP\\OneDrive\\Pictures\\Screenshots\\Screenshot 2025-11-07 074632.png");
+            FileInputStream fin = new FileInputStream("C:\\Users\\HP\\OneDrive\\Pictures\\Screenshots\\sjava1.png");
 
             pstmt.setBinaryStream(1, fin, fin.available());
 
