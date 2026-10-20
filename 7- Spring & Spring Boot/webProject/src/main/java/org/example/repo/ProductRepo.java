@@ -23,5 +23,27 @@ public class ProductRepo {
     public List<Product> getProducts() {
         return products;
     }
+
+    public String addProduct(Product product) {
+        products.add(product);
+        return "product is added";
+    }
+
+    public String update(Product p ) {
+        for(Product pOld : products){
+            if(pOld.getId() == p.getId()){
+                pOld.setName(p.getName());
+                pOld.setCategary(p.getCategary());
+                pOld.setPrice(p.getPrice());
+                return "success";
+            }
+        }
+        return "not found";
+    }
+
+    public String delete(int id) {
+        boolean removed = products.removeIf(p -> p.getId()==id);
+        return removed?"deleted": "not found";
+    }
 }
 

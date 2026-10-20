@@ -1,1 +1,16 @@
-/5-Servlet/servletSetup/target/
+# Ignore all compiled Java class files
+*.class
+
+# Ignore Maven build directories
+target/
+
+# Ignore IDE-specific settings
+.idea/
+*.iml
+.settings/
+.project/
+.classpath/
+
+# Ignore temporary crash files
+tempCodeRunnerFile.java
+

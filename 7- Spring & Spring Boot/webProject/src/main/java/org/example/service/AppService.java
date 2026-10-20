@@ -13,7 +13,19 @@ public class AppService {
     @Autowired
     private ProductRepo repo;
 
+    public String addProduct(Product product) {
+        return repo.addProduct(product);
+    }
+
     public List<Product> callProduct(){
         return repo.getProducts();
+    }
+
+    public String update(Product p) {
+        return repo.update(p);
+    }
+
+    public String delete(int id) {
+        return repo.delete(id);
     }
 }

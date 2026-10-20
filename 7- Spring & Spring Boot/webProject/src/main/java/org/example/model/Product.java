@@ -49,4 +49,5 @@ public class Product {
     public void setCategary(String categary) {
         this.categary = categary;
     }
+
 }
